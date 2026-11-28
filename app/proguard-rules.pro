@@ -1,17 +1,4 @@
-# Add project specific ProGuard rules here.
-# By default, the flags in this file are appended to flags specified
-# in /Users/xuning/Desktop/Android/sdk/tools/proguard/proguard-android.txt
-# You can edit the include path and order by changing the proguardFiles
-# directive in build.gradle.
-#
-# For more details, see
-#   http://developer.android.com/guide/developing/tools/proguard.html
-
-# Add any project specific keep options here:
-
-# If your project uses WebView with JS, uncomment the following
-# and specify the fully qualified class name to the JavaScript interface
-# class:
-#-keepclassmembers class fqcn.of.javascript.interface.for.webview {
-#   public *;
-#}
+# AIDL 生成的接口、Stub、Proxy 会被 Binder 反射/跨进程使用，必须保留
+-keep interface keep.jack.com.processkeep.ProcessService { *; }
+-keep class keep.jack.com.processkeep.ProcessService$Stub { *; }
+-keep class keep.jack.com.processkeep.ProcessService$Stub$Proxy { *; }
