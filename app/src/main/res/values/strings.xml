@@ -1,3 +1,35 @@
 <resources>
     <string name="app_name">ProcessKeep</string>
+
+    <string name="section_system">系统环境</string>
+    <string name="section_strategy">当前系统激活的兼容策略</string>
+    <string name="section_services">双进程守护状态</string>
+    <string name="section_permission">权限与白名单</string>
+    <string name="section_exit">最近进程退出记录</string>
+
+    <string name="label_local">LocalService（主进程）</string>
+    <string name="label_remote">RemoteService（:remote 进程）</string>
+    <string name="status_running">运行中 · PID %1$d · 已存活 %2$d 秒</string>
+    <string name="status_stopped">未运行</string>
+
+    <string name="perm_enabled">保活开关：%1$s</string>
+    <string name="perm_notification">通知权限：%1$s</string>
+    <string name="perm_battery">电池优化豁免：%1$s</string>
+    <string name="yes">是</string>
+    <string name="no">否</string>
+
+    <string name="btn_start">启动 / 刷新保活</string>
+    <string name="btn_stop">停止保活</string>
+    <string name="btn_battery">申请电池优化豁免</string>
+    <string name="btn_notification">通知设置</string>
+
+    <string name="toast_start_ok">保活服务已启动</string>
+    <string name="toast_start_deferred">系统限制后台启动，已交给 JobScheduler 稍后拉起</string>
+    <string name="toast_stopped">保活服务已停止</string>
+    <string name="toast_cannot_open">当前设备无法打开该设置页</string>
+
+    <string name="notif_channel_name">保活守护</string>
+    <string name="notif_channel_desc">双进程守护服务运行时的常驻通知</string>
+    <string name="notif_title">ProcessKeep 保活中</string>
+    <string name="notif_text">%1$s 正在运行</string>
 </resources>
